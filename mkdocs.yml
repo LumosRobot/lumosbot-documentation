@@ -1,0 +1,35 @@
+site_name: LumosBot Documentation
+site_description: Autonomous Robot Platform Documentation
+site_author: Lumos Robotics
+
+repo_url: https://github.com/lumosbot/lumosbot-documentation
+repo_name: lumosbot-documentation
+
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.highlight
+    - content.code.copy
+
+nav:
+  - Home: index.md
+  - Getting Started: getting-started.md
+  - Architecture: architecture.md
+  - Modules:
+      - Perception: modules/perception.md
+      - Planning: modules/planning.md
+      - Control: modules/control.md
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - codehilite
+  - toc:
+      permalink: true
