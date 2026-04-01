@@ -1,13 +1,10 @@
 # LumosBot Documentation
 
-This repository contains the official documentation for LumosBot.
+## Run locally
 
-## 🌐 Online Docs
-
-https://lumosbot.github.io/lumosbot-documentation/
-
-## 🚀 Local Preview
-
-```bash
 pip install -r requirements.txt
 mkdocs serve
+
+## Deploy
+
+Push to main branch, GitHub Actions will deploy automatically.

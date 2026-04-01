@@ -1,36 +1,29 @@
 # 🚀 LumosBot Documentation
 
-Welcome to the **Lumos Robotics Platform**.
+Welcome to Lumos Robotics Autonomous Platform.
 
----
+## Modules
 
-## 📦 What is LumosBot?
-
-LumosBot is a modular robotics platform designed for:
-
-- Lumos Robotics navigation
-- Lus & Nix
-- Mos
-- FastUmiData & BestMan
-
----
-
-## 🧱 Architecture Overview
-
-- Robotics
+- Lumos
+- FastUmi
 - Arm
-- FastUmiData
 
----
+## Quick Start
 
-## 🚀 Quick Start
+See Getting Started.
 
-See 👉 [Getting Started](getting-started.md)
+# ---------- docs/getting-started.md ----------
+# Getting Started
 
----
+## Install
 
-## 📚 Modules
+```bash
+git clone https://github.com/LumosRobot/lumosbot.git
+cd lumosbot
+```
 
-- [Robotics](modules/robotics.md)
-- [Arm](modules/arm.md)
-- [FastUmiData](modules/fastumidata.md)
+## Run
+
+```bash
+ros2 launch lumos bringup.launch.py
+```
